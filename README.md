@@ -1,5 +1,8 @@
 # Comic Chat on a Cheap Yellow Display
 
+> **Note:** this project, including its code, tools and documentation, was written by an
+> AI coding assistant, directed and tested on real hardware by a human.
+
 An IRC client for a €10 ESP32 touchscreen that shows a channel as a comic strip,
 the way **Microsoft Comic Chat** (1996) did. The characters, backgrounds, emotion
 rules and panel layout come from Microsoft's own Comic Chat source, which
