@@ -1,0 +1,5 @@
+.pio/
+.vscode/
+include/config.h
+comic-chat/
+__pycache__/
